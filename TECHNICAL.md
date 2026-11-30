@@ -60,6 +60,10 @@ After changing `prompt.md` or anything in `nodes/`: `node check.mjs && node buil
 
 20 items graded: 2 cards, 16 judged not relevant, 2 unreadable replies (retried next run). A manual review of the 16 found 15 clearly not tools (news, developer infrastructure, talks, how-to guides) and 1 borderline. The fix was a better feed (Google Workspace release notes), not a looser prompt.
 
+## Unreadable replies fixed (30 Nov 2026)
+
+Each run was losing about 3 items as "unreadable". Cause: `claude-haiku-5-5` thinks before it answers, and thinking counts toward `max_tokens`. At 700, a long think left no room for the JSON. The limit is now 4000. The next run graded the 3 retried items with 0 unreadable.
+
 ## Backfill (25 Nov 2026)
 
 A one-off script pulled 225 items from the last 60 days of the feeds. They were graded by hand in Claude Code against `prompt.md`'s rules, not by the workflow: 16 became cards (marked `"model": "backfill-2026-11-25"`), and the other 209 were added to the seen list so the daily run skips them. Most rejects were customer stories, research, policy, partnerships and how-to guides.
