@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30T07:26:14.277Z",
+  "updated": "2026-11-30T07:27:44.381Z",
   "feeds_failed": [
     "Microsoft 365",
     "Microsoft",
@@ -7,6 +7,25 @@
     "Mistral"
   ],
   "cards": [
+    {
+      "url": "http://workspaceupdates.googleblog.com/2026/11/weekly-recap-11-27-2026.html",
+      "title": "Gemini Notebook flashcards get three study updates",
+      "what": "Flashcards in Gemini Notebook now help you retain facts, measure how fast you recall them, and keep a regular review habit.",
+      "audiences": [
+        "Internal comms & HR"
+      ],
+      "try_for": "Turn a training document into flashcards and quiz yourself on the key points before the session.",
+      "verdict": "Watch",
+      "impact": 1,
+      "why": "The text describes the updates but does not say who can use them or when, so availability is unclear.",
+      "catch": "The text does not say which Gemini Notebook plans or regions get these updates, or how well the flashcards work on company material.",
+      "data_caution": "Avoid pasting confidential recipes, formulas, unreleased product plans or personal employee data into flashcards.",
+      "source": "Google Workspace",
+      "date": "2026-11-27T17:13:18.459Z",
+      "original_title": "Google Workspace Weekly Recap - November 27, 2026",
+      "graded_at": "2026-11-30T07:27:43.552Z",
+      "model": "claude-haiku-5-5"
+    },
     {
       "url": "https://news.sap.com/2026/11/mastering-cbam-compliance-what-latest-sap-release-means-for-declarants/",
       "title": "SAP release for EU carbon border reporting (CBAM)",
@@ -44,6 +63,25 @@
       "original_title": "New study enhancements for Flashcards in Gemini Notebook",
       "graded_at": "2026-11-25T03:31:51.611979+00:00",
       "model": "backfill-2026-11-25"
+    },
+    {
+      "url": "https://about.fb.com/news/2026/11/introducing-muse-in-the-uk-a-personal-ai-agent-you-control/",
+      "title": "Meta's Muse personal AI agent launches in UK",
+      "what": "Muse is a personal AI agent that you can give tasks to, not just ask questions, according to the announcement.",
+      "audiences": [
+        "Brand & marketing"
+      ],
+      "try_for": "Test it on one routine desk task, such as drafting a short social post, and compare the result with your usual method.",
+      "verdict": "Watch",
+      "impact": 1,
+      "why": "The announcement gives only a one-line description with no details on tasks, pricing or work use, so it is too thin to judge.",
+      "catch": "It is a consumer product in the UK, and the text does not say whether staff can use it for work or what it can access.",
+      "data_caution": "Do not give it confidential company, customer or pricing data, since the text says nothing about how it handles data.",
+      "source": "Meta",
+      "date": "2026-11-24T06:00:40.000Z",
+      "original_title": "Introducing Muse in the UK: A Personal AI Agent You Control",
+      "graded_at": "2026-11-30T07:27:43.552Z",
+      "model": "claude-haiku-5-5"
     },
     {
       "url": "https://openai.com/business/customer-stories/clay-plugins-openai",
@@ -660,6 +698,7 @@
     "https://news.sap.com/2026/11/sap-planqc-bring-quantum-computing-business-processes/",
     "https://news.sap.com/2026/11/ai-changing-first-job-youth-employment-business-agenda/",
     "https://about.fb.com/news/2026/11/king-shah-rukh-khan-at-house-of-instagram-storytelling-lessons-creative-risk-taking-and-a-new-song-release/",
-    "https://about.fb.com/news/2026/11/instagram-for-tv-comes-to-india-introducing-new-ways-to-watch-reels-together/"
+    "https://about.fb.com/news/2026/11/instagram-for-tv-comes-to-india-introducing-new-ways-to-watch-reels-together/",
+    "https://about.fb.com/news/2026/11/muse-now-available-in-the-uk-muse-does-the-work-you-stay-in-control/"
   ]
 }
