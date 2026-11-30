@@ -1,11 +1,31 @@
 {
-  "updated": "2026-11-25T04:08:07.482Z",
+  "updated": "2026-11-30T07:26:14.277Z",
   "feeds_failed": [
     "Microsoft 365",
     "Microsoft",
+    "Salesforce",
     "Mistral"
   ],
   "cards": [
+    {
+      "url": "https://news.sap.com/2026/11/mastering-cbam-compliance-what-latest-sap-release-means-for-declarants/",
+      "title": "SAP release for EU carbon border reporting (CBAM)",
+      "what": "An SAP software release aimed at helping importers meet EU carbon border (CBAM) reporting rules.",
+      "audiences": [
+        "Finance"
+      ],
+      "try_for": "Ask your SAP team whether this CBAM release is installed or planned for your system, and what it would change.",
+      "verdict": "Watch",
+      "impact": 1,
+      "why": "The text names no specific features, access route or availability date, so it is too thin to judge; it also needs a company SAP upgrade, not a personal test.",
+      "catch": "The article describes a deadline and compliance need, not what the tool actually does, so its fit for your processes is unknown.",
+      "data_caution": "Keep supplier emissions data, import volumes and shipment records out of any tool not approved by IT and Legal.",
+      "source": "SAP",
+      "date": "2026-11-27T11:15:00.000Z",
+      "original_title": "Mastering CBAM Compliance: What SAP’s Latest Release Means for Declarants",
+      "graded_at": "2026-11-30T07:26:13.895Z",
+      "model": "claude-haiku-5-5"
+    },
     {
       "url": "http://workspaceupdates.googleblog.com/2026/11/new-study-enhancements-for-flashcards-in-Gemini-Notebook.html",
       "title": "Flashcards in Gemini Notebook get images and reminders",
@@ -624,6 +644,22 @@
     "https://www.salesforce.com/news/press-releases/2026/11/19/salesforce-si-export-consortium/",
     "https://about.fb.com/news/2026/11/researchers-using-meta-open-weight-ai-models-medical-breakthroughs/",
     "https://about.fb.com/news/2026/11/advancing-science-together-highlights-from-the-open-source-ai-for-science-summit/",
-    "https://about.fb.com/news/2026/11/meta-premieres-indias-first-government-led-microdrama-series-on-scams-awareness/"
+    "https://about.fb.com/news/2026/11/meta-premieres-indias-first-government-led-microdrama-series-on-scams-awareness/",
+    "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week",
+    "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera",
+    "https://www.theverge.com/tech/1041801/android-intelligence-create-my-widget-gemini",
+    "https://www.theverge.com/policy/1042620/character-ai-sale-state-ags-block-selling-users-chats",
+    "https://www.theverge.com/entertainment/1042221/google-my-channel-ai-video-patent",
+    "https://zapier.com/blog/pipedream-workflows",
+    "https://zapier.com/blog/best-document-management-software",
+    "https://zapier.com/blog/best-ai-grammar-checker-rewording-tool",
+    "http://workspaceupdates.googleblog.com/2026/11/rooms-more-actions-panel-reordering.html",
+    "https://www.microsoft.com/en-us/power-platform/blog/2026/11/24/now-available-cross-region-link-to-fabric-and-update-connection/",
+    "https://news.sap.com/2026/11/how-sap-helps-accelerate-india-growth/",
+    "https://news.sap.com/2026/11/build-first-agentic-use-case-new-whitepaper-road-map-enterprise-ai/",
+    "https://news.sap.com/2026/11/sap-planqc-bring-quantum-computing-business-processes/",
+    "https://news.sap.com/2026/11/ai-changing-first-job-youth-employment-business-agenda/",
+    "https://about.fb.com/news/2026/11/king-shah-rukh-khan-at-house-of-instagram-storytelling-lessons-creative-risk-taking-and-a-new-song-release/",
+    "https://about.fb.com/news/2026/11/instagram-for-tv-comes-to-india-introducing-new-ways-to-watch-reels-together/"
   ]
 }
