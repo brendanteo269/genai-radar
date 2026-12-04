@@ -179,6 +179,28 @@ details > :not(summary) { margin-left: 20px; }
 details li { margin-bottom: 8px; }
 footer { margin-top: 48px; color: var(--muted); font-size: 13px; max-width: 68ch; }
 
+/* Ask the radar: a question box under the page properties. */
+.ask { margin: 0 0 48px; }
+.ask form { display: flex; gap: 8px; }
+.ask input { flex: 1; min-width: 0; min-height: 40px; padding: 8px 12px; border: 1px solid var(--line); border-radius: 8px; background: var(--card); color: var(--ink); font: inherit; font-size: 15px; }
+.ask input:focus-visible { outline: 2px solid var(--brand); outline-offset: 0; }
+.ask .go { min-height: 40px; padding: 0 16px; border: 0; border-radius: 8px; background: var(--brand); color: var(--on-solid); font-weight: 600; cursor: pointer; }
+@media (prefers-color-scheme: dark) { .ask .go { background: var(--try); } }
+.ask .go:disabled { opacity: 0.6; cursor: progress; }
+.ask .hint { font-size: 13px; color: var(--muted); margin: 8px 0 0; }
+.ask .tries { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 10px; }
+.ask .tries button { padding: 2px 10px; border: 1px solid var(--line); border-radius: 999px; background: transparent; color: var(--muted); font-size: 13px; cursor: pointer; }
+.ask .tries button:hover { background: var(--hover); color: var(--ink); }
+.reply { margin-top: 20px; padding: 18px 20px; border: 1px solid var(--line); border-radius: 8px; background: var(--card); }
+.reply:empty { display: none; }
+.reply > p { margin: 0; }
+.reply .none { color: var(--muted); }
+.reply ol { margin: 16px 0 0; padding: 14px 0 0 20px; border-top: 1px solid var(--line); font-size: 14px; }
+.reply li { margin-bottom: 12px; }
+.reply li a { color: var(--ink); font-weight: 600; }
+.reply .meta { color: var(--muted); }
+.reply blockquote { margin: 4px 0 0; padding-left: 10px; border-left: 2px solid var(--axis); color: var(--muted); }
+
 /* Motion: short, once per render, and off for people who ask for less motion. */
 @media (prefers-reduced-motion: no-preference) {
   .tile { animation: rise 240ms ease-out both; animation-delay: calc(var(--i, 0) * 25ms); }
@@ -264,6 +286,17 @@ footer { margin-top: 48px; color: var(--muted); font-size: 13px; max-width: 68ch
       <dt>Graded for</dt><dd>Brand &amp; marketing, Sales, Supply chain &amp; brewery, Finance, Internal comms &amp; HR</dd>
       <dt>Made with</dt><dd>n8n and Claude</dd>
     </dl>
+
+    <section class="ask" aria-labelledby="ask-h">
+      <h2 class="sec" id="ask-h" style="margin-top:0">Ask the radar</h2>
+      <form id="ask-form" style="margin-top:16px">
+        <input id="ask-q" type="text" maxlength="300" autocomplete="off" placeholder="e.g. Which new tools help sales teams?" aria-label="Your question">
+        <button class="go" id="ask-go" type="submit">Ask</button>
+      </form>
+      <p class="hint">Answers come only from the announcements the radar has read. Every quote is checked against its source before it is shown, and the radar says so when it does not know.</p>
+      <div class="tries" id="ask-tries"></div>
+      <div class="reply" id="ask-reply" aria-live="polite"></div>
+    </section>
 
     <div class="kpis" id="kpis"></div>
     <div class="charts" id="charts"></div>
@@ -479,6 +512,43 @@ function openDetail(c) {
   for (const img of card.querySelectorAll("img")) img.onerror = () => { img.style.visibility = "hidden"; };
 }
 document.getElementById("detail").addEventListener("click", (e) => { if (e.target === e.currentTarget) e.currentTarget.close(); });
+
+// Ask the radar. The server returns plain text only; it is written with textContent like everything else.
+{
+  const form = document.getElementById("ask-form"), input = document.getElementById("ask-q");
+  const go = document.getElementById("ask-go"), out = document.getElementById("ask-reply");
+  const TRIES = ["How many languages can Google Meet translate?", "Is there a tool to prove an image was made by AI?", "How much does Copilot Studio cost?"];
+  document.getElementById("ask-tries").replaceChildren(...TRIES.map(t => {
+    const b = el("button", null, t); b.type = "button"; b.onclick = () => { input.value = t; form.requestSubmit(); }; return b;
+  }));
+  form.addEventListener("submit", async (e) => {
+    e.preventDefault();
+    const question = input.value.trim();
+    if (!question) return input.focus();
+    go.disabled = true; go.textContent = "Reading…";
+    out.replaceChildren(el("p", "none", "Searching the announcements and checking quotes. This takes a few seconds."));
+    try {
+      const res = await fetch("/api/ask", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ question }) });
+      const r = await res.json();
+      if (r.status !== "answered") { out.replaceChildren(el("p", "none", r.message || "No answer.")); return; }
+      // One list item per source page, with every quote taken from it.
+      const list = el("ol"), items = {};
+      for (const c of r.citations) {
+        if (!items[c.n]) {
+          const li = items[c.n] = el("li"), href = safeUrl(c.url), title = c.card || c.title;
+          if (href) { const a = el("a", null, title); a.href = href; a.target = "_blank"; a.rel = "noopener noreferrer"; li.append(a); }
+          else li.append(el("b", null, title));
+          li.append(el("div", "meta", [c.source, day(c.date)].filter(Boolean).join(" · ")));
+          list.append(li);
+        }
+        items[c.n].append(el("blockquote", null, "“" + c.quote + "”"));
+      }
+      out.replaceChildren(el("p", null, r.answer), list);
+    } catch {
+      out.replaceChildren(el("p", "none", "Could not reach the radar. Try again in a minute."));
+    } finally { go.disabled = false; go.textContent = "Ask"; }
+  });
+}
 
 function render() {
   renderSidebar();

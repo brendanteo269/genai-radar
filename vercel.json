@@ -1,0 +1,9 @@
+{
+  "functions": {
+    "api/ask.js": {
+      "maxDuration": 60,
+      "includeFiles": "ask/index.json",
+      "excludeFiles": "{node_modules/n8n/**,node_modules/onnxruntime-web/**,node_modules/onnxruntime-node/bin/napi-v6/darwin/**,node_modules/onnxruntime-node/bin/napi-v6/win32/**,node_modules/onnxruntime-node/bin/napi-v6/linux/arm64/**,node_modules/@img/*darwin*/**,node_modules/@img/*win32*/**}"
+    }
+  }
+}

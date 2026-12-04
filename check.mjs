@@ -77,5 +77,17 @@ if (isMain) {
   assert.equal(merged.added, 2);
   assert.deepEqual(saved.seen, ['https://x.com/c'], 'remembers links judged not relevant');
 
+  // Ask the radar: a quote counts only if it is really in the passage it names (typography differences allowed).
+  const { verify } = (await import('./api/_rag.js')).default;
+  const passages = [{ text: 'GPT\u20116.2 Astra is our new “frontier” model for your hardest projects.' }, { text: 'Bananas are yellow and grow in bunches.' }];
+  const v = verify({ citations: [
+    { passage: 1, quote: 'GPT-6.2 Astra is our new "frontier" model' },   // plain hyphen and quotes: kept
+    { passage: 2, quote: 'GPT-6.2 Astra is our new "frontier" model' },   // right words, wrong passage: dropped
+    { passage: 1, quote: 'Astra is our cheapest model for every project' }, // not in the text: dropped
+    { passage: 9, quote: 'Bananas are yellow and grow' },                 // no such passage: dropped
+    { passage: 2, quote: 'Bananas' },                                     // too short to prove anything: dropped
+  ] }, passages);
+  assert.equal(v.good.length, 1); assert.equal(v.bad.length, 4);
+
   console.log('All box checks passed.');
 }
