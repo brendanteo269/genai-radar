@@ -1,12 +1,185 @@
 {
-  "updated": "2026-11-30T07:27:44.381Z",
+  "updated": "2026-12-04T06:32:37.788Z",
   "feeds_failed": [
+    "Power Platform",
     "Microsoft 365",
-    "Microsoft",
-    "Salesforce",
-    "Mistral"
+    "Microsoft"
   ],
   "cards": [
+    {
+      "url": "http://workspaceupdates.googleblog.com/2026/12/faster-more-accurate-real-time-speech-translation-in-Google-Meet-with-Gemini-4-Live-Translate.html",
+      "title": "Faster live speech translation in Google Meet",
+      "what": "Google Meet translates spoken words during calls, now with a newer model that starts translated speech sooner and handles language switches better.",
+      "audiences": [
+        "Sales"
+      ],
+      "try_for": "Join a Google Meet call with a non-English-speaking distributor or bar partner and turn on translated speech to follow the conversation.",
+      "verdict": "Try now",
+      "impact": 1,
+      "why": "The upgrade rolls out automatically and speech translation is on by default for eligible editions, and reps already run multilingual calls.",
+      "catch": "Only eligible Google Workspace editions get it, and the text does not say which languages or meeting types are covered beyond the 63 listed.",
+      "data_caution": "Do not discuss unreleased pricing, recipes or confidential contract terms on a call where live translation is running, since speech is processed by the translation model.",
+      "source": "Google Workspace",
+      "date": "2026-12-03T20:05:07.917Z",
+      "original_title": "Faster, more accurate real-time speech translation in Google Meet with Gemini 4 Live Translate",
+      "graded_at": "2026-12-04T06:32:37.382Z",
+      "model": "claude-haiku-5-5"
+    },
+    {
+      "url": "https://www.theverge.com/tech/1049659/google-pillowfort-labs-ai-experiment-gaming",
+      "title": "Google experimental tool for making 2D and 3D games",
+      "what": "Lets you build, edit and publish simple 2D and 3D games by answering guided questions or uploading your own art.",
+      "audiences": [
+        "Brand & marketing"
+      ],
+      "try_for": "Sketch a simple 2D branded game concept from a few guided questions to test a playable campaign idea.",
+      "verdict": "Watch",
+      "impact": 1,
+      "why": "The tool is experimental and the text does not say who can access it or what it costs.",
+      "catch": "It is an experiment, so access may be limited and it is not built for brand campaigns.",
+      "data_caution": "Do not upload unreleased brand art, product formulas or confidential campaign plans.",
+      "source": "The Verge",
+      "date": "2026-12-03T18:00:00.000Z",
+      "original_title": "Google has a new game-making tool for ‘co-creation’ with AI",
+      "graded_at": "2026-12-04T06:32:37.382Z",
+      "model": "claude-haiku-5-5"
+    },
+    {
+      "url": "http://workspaceupdates.googleblog.com/2026/12/catch-up-on-missed-meetings-with-video-recaps-in-Google-Meet.html",
+      "title": "Video recaps of Google Meet meetings",
+      "what": "Google Meet makes a short AI-narrated video recap of a meeting when recording and Take notes for me are on, and links it in follow-up emails and calendar events.",
+      "audiences": [
+        "Internal comms & HR",
+        "Supply chain & brewery"
+      ],
+      "try_for": "Watch the video recap of a missed team meeting instead of the full recording or transcript.",
+      "verdict": "Try now",
+      "impact": 2,
+      "why": "It is available to ordinary users today once admins switch on the needed tools, and catching up on meetings is a routine task.",
+      "catch": "It works only for English meetings, and it needs recording, notes and Google Vids all enabled for the organizer.",
+      "data_caution": "Do not record meetings that discuss pricing, personnel, or unreleased products, since the recap keeps the recording's sharing permissions.",
+      "source": "Google Workspace",
+      "date": "2026-12-03T17:54:29.185Z",
+      "original_title": "Catch up on missed meetings with video recaps in Google Meet",
+      "graded_at": "2026-12-04T06:32:37.383Z",
+      "model": "claude-haiku-5-5"
+    },
+    {
+      "url": "http://workspaceupdates.googleblog.com/2026/12/create-and-import-scatter-charts-with-straight-and-smooth-lines-in-Google-Sheets.html",
+      "title": "Google Sheets adds more scatter chart styles",
+      "what": "Lets you make scatter charts with straight or smooth connecting lines and style each series' line and points.",
+      "audiences": [
+        "Finance",
+        "Supply chain & brewery"
+      ],
+      "try_for": "Build a scatter chart with straight lines from a monthly figures sheet, then check that the lines survive an Excel import.",
+      "verdict": "Try now",
+      "impact": 1,
+      "why": "It is available to all Workspace and personal account users, and it improves a chart task staff already do.",
+      "catch": "The rollout is gradual over up to 15 days, so the new options may not show in your account yet.",
+      "data_caution": "Don't put confidential financial figures into a personal Google account when testing charts.",
+      "source": "Google Workspace",
+      "date": "2026-12-02T21:48:09.686Z",
+      "original_title": "Create and import scatter charts with straight and smooth lines in Google Sheets",
+      "graded_at": "2026-12-04T06:32:37.383Z",
+      "model": "claude-haiku-5-5"
+    },
+    {
+      "url": "https://www.salesforce.com/news/linked-content/chatgptforce-the-ai-you-love-the-crm-you-trust/",
+      "title": "ChatGPT tie-in with Salesforce CRM",
+      "what": "The title suggests ChatGPT is linked to the Salesforce CRM, but the text gives no details on what it does.",
+      "audiences": [
+        "Sales"
+      ],
+      "try_for": "Check with IT whether ChatGPT is linked to your Salesforce CRM before using it for visit prep.",
+      "verdict": "Watch",
+      "impact": 1,
+      "why": "The text is only a title and a link with no description, so availability and features cannot be confirmed.",
+      "catch": "Nothing in the text says what the link does, who can use it, or what it costs.",
+      "data_caution": "Do not paste customer account details or pricing into any AI tool until IT confirms how company data is handled.",
+      "source": "Salesforce",
+      "date": "2026-12-02T21:27:40.000Z",
+      "original_title": "ChatGPTforce: The AI you love. The CRM you trust.",
+      "graded_at": "2026-12-04T06:32:37.383Z",
+      "model": "claude-haiku-5-5"
+    },
+    {
+      "url": "https://openai.com/business/customer-stories/leave-a-nest",
+      "title": "\"dot\" tool that flags outdated slides and handles IT requests",
+      "what": "A tool called dot catches outdated content in a slide deck and also takes IT requests through Slack, according to a customer story from OpenAI.",
+      "audiences": [
+        "Internal comms & HR"
+      ],
+      "try_for": "Ask whether your own training or announcement slides are current, if your company has access to dot.",
+      "verdict": "Watch",
+      "impact": 1,
+      "why": "The text is a customer story and does not say whether dot is available to ordinary staff or how to get it.",
+      "catch": "The text does not say what dot is, who can use it, or what it costs, so the details are unclear.",
+      "data_caution": "Do not paste confidential slides, HR records or IT login details into any tool until your IT team has approved it.",
+      "source": "OpenAI",
+      "date": "2026-12-02T20:00:00.000Z",
+      "original_title": "How Leave a Nest’s CIO caught an outdated slide with his dot",
+      "graded_at": "2026-12-04T06:32:37.382Z",
+      "model": "claude-haiku-5-5"
+    },
+    {
+      "url": "https://zapier.com/blog/proof-next-gen-zaps",
+      "title": "Zapier case study: AI-assisted sales reply workflow",
+      "what": "A case study showing how one company's GTM engineer built an AI-assisted workflow in Zapier to handle inbound sales replies.",
+      "audiences": [
+        "Sales"
+      ],
+      "try_for": "Read the full case study to see whether its inbound reply steps could match how your team answers prospect emails today.",
+      "verdict": "Watch",
+      "impact": 1,
+      "why": "The text is thin: it describes one company's internal build and never says what the workflow does step by step or how to set one up.",
+      "catch": "It is a customer story, not a how-to, so the time saved and the setup needed are unclear from this text alone.",
+      "data_caution": "Do not paste prospect names, contact details or deal terms into any AI workflow unless IT has approved it.",
+      "source": "Zapier",
+      "date": "2026-12-02T14:00:00.000Z",
+      "original_title": "How a GTM engineer at Proof runs inbound sales replies without opening the Zapier editor",
+      "graded_at": "2026-12-04T06:32:37.382Z",
+      "model": "claude-haiku-5-5"
+    },
+    {
+      "url": "https://mistral.ai/news/content-authenticity/",
+      "title": "Tools to check if content is AI-made",
+      "what": "Based only on the title, it may label or detect content made by generative AI, but the text does not say how it works.",
+      "audiences": [
+        "Brand & marketing"
+      ],
+      "try_for": "Check whether an AI-made campaign image or post carries any origin label before it goes out, once the tool is available.",
+      "verdict": "Watch",
+      "impact": 1,
+      "why": "The announcement has no description, so it is unclear what the tool does or whether staff can use it yet.",
+      "catch": "Detection tools can miss content or flag human work, so they cannot prove where something came from.",
+      "data_caution": "Do not upload unreleased campaign visuals or consumer research to an outside checking tool until IT approves it.",
+      "source": "Mistral",
+      "date": "2026-12-02T10:43:32.000Z",
+      "original_title": "Content authenticity and detection tools for generative AI transparency",
+      "graded_at": "2026-12-04T06:32:37.383Z",
+      "model": "claude-haiku-5-5"
+    },
+    {
+      "url": "https://mistral.ai/news/voxtral-transcribe-3-tech-deep-dive/",
+      "title": "Mistral's speech-to-text tool, now in more languages",
+      "what": "It turns recorded or live speech into text, labels who is speaking, and supports more than 50 languages.",
+      "audiences": [
+        "Internal comms & HR",
+        "Sales"
+      ],
+      "try_for": "Transcribe a recorded team meeting or customer visit to draft notes, once the tool is available to you.",
+      "verdict": "Watch",
+      "impact": 2,
+      "why": "The text describes the speech tool but does not say who can use it, how, or at what cost, and the link is a technical deep dive.",
+      "catch": "The text gives no availability, pricing or accuracy figures for your own recordings, so results in your setting are unknown.",
+      "data_caution": "Do not upload recordings with customer names, staff personal details or unreleased plans until IT has approved the tool.",
+      "source": "Mistral",
+      "date": "2026-12-01T12:00:23.000Z",
+      "original_title": "Voxtral Transcribe 3: Under the hood.",
+      "graded_at": "2026-12-04T06:32:37.383Z",
+      "model": "claude-haiku-5-5"
+    },
     {
       "url": "http://workspaceupdates.googleblog.com/2026/11/weekly-recap-11-27-2026.html",
       "title": "Gemini Notebook flashcards get three study updates",
@@ -699,6 +872,41 @@
     "https://news.sap.com/2026/11/ai-changing-first-job-youth-employment-business-agenda/",
     "https://about.fb.com/news/2026/11/king-shah-rukh-khan-at-house-of-instagram-storytelling-lessons-creative-risk-taking-and-a-new-song-release/",
     "https://about.fb.com/news/2026/11/instagram-for-tv-comes-to-india-introducing-new-ways-to-watch-reels-together/",
-    "https://about.fb.com/news/2026/11/muse-now-available-in-the-uk-muse-does-the-work-you-stay-in-control/"
+    "https://about.fb.com/news/2026/11/muse-now-available-in-the-uk-muse-does-the-work-you-stay-in-control/",
+    "https://openai.com/business/customer-stories/intuit",
+    "https://openai.com/index/how-we-measure-alignment",
+    "https://openai.com/business/customer-stories/pillsbury",
+    "https://openai.com/index/the-demand-for-frontier-intelligence",
+    "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+    "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/",
+    "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/",
+    "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
+    "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
+    "https://www.theverge.com/ai-artificial-intelligence/1050049/jensen-huang-disastrous-performance-congress",
+    "https://www.theverge.com/ai-artificial-intelligence/1049852/encryption-ai-cracked-rumors",
+    "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate",
+    "https://www.theverge.com/report/1049633/black-friday-cyber-monday-agentic-ai-shopping-test",
+    "https://zapier.com/blog/best-todo-list-apps",
+    "https://zapier.com/blog/best-note-taking-apps",
+    "https://zapier.com/blog/n8n-vs-power-automate",
+    "https://zapier.com/blog/best-invoicing-software",
+    "http://workspaceupdates.googleblog.com/2026/12/redesigned-homepage-agenda-for-google-meet-hardware-devices.html",
+    "http://workspaceupdates.googleblog.com/2026/12/pre-launch-admin-controls-to-manage-room-controls-on-Google-Meet-hardware-devices-from-Companion-mode.html",
+    "https://news.sap.com/2026/12/cop31-after-antalya-economy-leads/",
+    "https://news.sap.com/2026/12/sap-holiday-shopping-season-2026/",
+    "https://news.sap.com/2026/12/assistance-dogs-sap-workplace-colleagues-on-four-paws/",
+    "https://news.sap.com/2026/12/systems-mission-usda-takes-on-generational-challenge/",
+    "https://news.sap.com/2026/12/how-ai-reshapes-sap-s4hana-migration/",
+    "https://www.salesforce.com/news/stories/agent-identity-business-context/",
+    "https://www.salesforce.com/news/stories/aiforce-ecosystem-announcement/",
+    "https://www.salesforce.com/news/press-releases/2026/12/03/cyber-week-results-2026/",
+    "https://www.salesforce.com/news/stories/agents-pricing-packaging-update/",
+    "https://about.fb.com/news/2026/12/new-updates-to-messenger-kids-more-control-for-parents/",
+    "https://about.fb.com/news/2026/12/meet-muse-charm-the-on-the-go-device-made-just-for-your-muse/",
+    "https://about.fb.com/news/2026/12/build-your-facebook-dating-profile-with-instagram/",
+    "https://about.fb.com/news/2026/12/new-ways-to-find-start-and-join-communities-on-threads/",
+    "https://mistral.ai/news/mistral-crash-dynamics/",
+    "https://mistral.ai/news/keyrings-textorca-watermark/",
+    "https://mistral.ai/news/glm-5-4/"
   ]
 }
