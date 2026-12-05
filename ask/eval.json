@@ -10,7 +10,7 @@
     { "q": "What mistake did Leave a Nest's CIO's AI agent spot before his workshop?", "gold": ["leave-a-nest"], "expect": "slide" },
     { "q": "How does Proof's GTM engineer automate replies to inbound sales leads?", "gold": ["proof-next-gen-zaps"], "expect": "zap|agent|ai" },
     { "q": "What two methods does Mistral use to label content its AI produced?", "gold": ["content-authenticity"], "expect": "watermark" },
-    { "q": "How many languages does Voxtral Transcribe 3 cover?", "gold": ["voxtral-transcribe-3"], "expect": "50" },
+    { "q": "How many languages does Voxtral Transcribe 3 cover?", "gold": ["voxtral-transcribe-3"], "expect": "53" },
     { "q": "Can bots in Google Chat now send messages with tables?", "gold": ["weekly-recap-11-27", "google-chat"], "expect": "table" },
     { "q": "Which SAP product now handles CBAM declarations?", "gold": ["cbam"], "expect": "footprint" },
     { "q": "What changed about flashcards in Gemini Notebook?", "gold": ["flashcards"], "expect": "image|stopwatch|timer|streak" },

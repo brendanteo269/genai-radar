@@ -33,10 +33,17 @@ To start the page with more than a few days of cards, the last two months of ann
 - Top: how many cards are new this week, how many are worth trying now, and how many cards there are in all.
 - Below: the cards. A bigger change gets a bigger card. Click one for the detail.
 
+## Ask the radar
+
+Type a question and the radar answers from the announcements it has read (about 320 pages). Each answer quotes its source, and every quote is checked against that source before it is shown. When the pages do not hold the answer, it says so instead of guessing.
+
+Tested on 45 questions (34 it should answer, 11 it should refuse): all 34 answered from the right page, and all 11 refused, including 5 whose topic it had read but whose fact was missing. Details in [TECHNICAL.md](TECHNICAL.md).
+
 ## Where it is weak
 
 - It runs on a laptop, so it stops when the laptop is off.
 - Twelve feeds are a sample, not the whole market. Anthropic, Perplexity, Canva, Adobe and IBM publish no feed the radar can read; their news only arrives through The Verge or the form.
+- Ask the radar only knows pages the radar has read; its index is refreshed by hand (`node ask/build-index.mjs`), not by the daily run.
 - It is not advice on what data is safe to share. Follow your company's policy.
 
 ## More
