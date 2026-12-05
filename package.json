@@ -16,7 +16,6 @@
   },
   "devDependencies": {
     "@mozilla/readability": "^0.6.0",
-    "linkedom": "^0.18.15",
-    "n8n": "^2.48.8"
+    "linkedom": "^0.18.15"
   }
 }
